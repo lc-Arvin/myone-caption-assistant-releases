@@ -1,25 +1,24 @@
-# ChestnutOne 会场字幕助手下载
+# ONE Meet 会场字幕助手
 
-本仓库公开分发 ChestnutOne 字幕助手的 Windows 下载包、版本记录和使用说明。
+电脑安装桌面字幕助手后，输入会场验证码，即可独立收音、翻译和投屏。实时翻译需联网。只负责放映的电脑可以通过投屏码接收字幕。
 
-**[下载 0.2.2 · Windows x64 试用版](https://github.com/lc-Arvin/myone-caption-assistant-releases/releases/tag/v0.2.2)**
+## 下载 v0.4.0
 
-在 PPT / WPS 放映画面上叠加实时双语字幕。需要 MyOne 服务管理员提供有效投屏码或本场直达链接。
+| 系统 | 便携包 | 安装 |
+| --- | --- | --- |
+| Mac · Apple 芯片 | [下载 Mac 版](https://github.com/lc-Arvin/myone-caption-assistant-releases/releases/download/v0.4.0/ONE-Meet-Caption-Assistant-macOS-arm64-0.4.0.zip) | 解压后将「ONE Meet 字幕助手.app」拖到「应用程序」。本地签名，未经 Apple 公证。 |
+| Windows · x64 | [下载 Windows 版](https://github.com/lc-Arvin/myone-caption-assistant-releases/releases/download/v0.4.0/ONE-Meet-Caption-Assistant-Windows-x64-0.4.0.zip) | 完整解压到新文件夹，双击 `ChestnutOne-Caption-Assistant.exe`。便携版未签名。 |
 
-## 三步开始
+[版本说明](https://github.com/lc-Arvin/myone-caption-assistant-releases/releases/tag/v0.4.0) · [中文使用说明](https://github.com/lc-Arvin/myone-caption-assistant-releases/releases/download/v0.4.0/ONE-Meet-Caption-Assistant-Quick-Start-zh-CN.txt) · [SHA-256 校验值](releases/v0.4.0-SHA256SUMS.txt)
 
-1. 从 Releases 下载 Windows ZIP，完整解压整个文件夹。
-2. 运行 `ChestnutOne-Caption-Assistant.exe`，输入投屏码或直达链接。
-3. 选择放映屏幕，点击“显示字幕”，再照常播放 PPT / WPS。
+升级前请先退出旧版。请保留 Windows 文件夹内所有文件。如遇系统拦截，核对下载来源与校验值后联系设备管理员。GitHub 的 Source code 附件只包含下载仓库的文档。
 
-选择预设或修改样式时先看预览，点击“立即生效”才会更新正式屏幕。`Ctrl + Shift + F9` 可隐藏／恢复字幕。最近房间和样式保存在本机。
+## 会前彩排
 
-新增 17 项字体选择，支持两种语言分别设置；未安装的字体会提示并使用备用字体。
+1. 在主控电脑上选音源、试音，确认原文与译文语言，导入获准使用的术语和资料。
+2. 连接扩展屏，在「投屏管理」选择透明叠加、整屏字幕或绿幕，调整位置和颜色，确认候场文字并测试画面。
+3. 输入会场验证码，开始翻译。点选短句可以局部校正。切换候场后，恢复实时字幕会等新发言，不会回放候场发言。候场期间仍可能收音并记入文稿，私下交流前请暂停收音。
 
-当前为 Windows x64 未签名试用版，Windows 可能提示发行者未知；请在正式会场前使用实际设备彩排。GitHub 自动生成的 Source code 附件不是可运行应用。
+若这台电脑只负责放映，请点击右上角「仅接收字幕」，输入 8 位投屏码或粘贴授权的观众输出链接。
 
-- [全部版本与中文说明](https://github.com/lc-Arvin/myone-caption-assistant-releases/releases)
-- [旧版 0.2.0（回退备用）](https://github.com/lc-Arvin/myone-caption-assistant-releases/releases/tag/v0.2.0)
-- [旧版 0.1.2（回退备用）](https://github.com/lc-Arvin/myone-caption-assistant-releases/releases/tag/v0.1.2)
-- [网页会场字幕条](https://www.myone.bj.cn/caption-bar/)
-- [独立字幕屏](https://www.myone.bj.cn/display)
+[网页会场](https://www.myone.bj.cn/venue/) · [会场操作手册](https://www.myone.bj.cn/venue/manual.html) · [网页会场字幕条](https://www.myone.bj.cn/caption-bar/) · [独立字幕屏](https://www.myone.bj.cn/display) · [历史版本](https://github.com/lc-Arvin/myone-caption-assistant-releases/releases) · [旧版 Windows 0.2.5](https://github.com/lc-Arvin/myone-caption-assistant-releases/releases/tag/v0.2.5)
